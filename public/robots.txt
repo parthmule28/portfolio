@@ -1,0 +1,10 @@
+# Allow only the Internet Archive's current and legacy crawlers.
+User-agent: archive.org_bot
+Allow: /
+
+User-agent: ia_archiver
+Allow: /
+
+# Ask every other compliant crawler not to access any URL.
+User-agent: *
+Disallow: /
