@@ -1,0 +1,15 @@
+# Local secrets and Cloudflare development state
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+
+# Private key material
+*.key
+*.pem
+
+# Local operating system and editor files
+.DS_Store
+*.swp
